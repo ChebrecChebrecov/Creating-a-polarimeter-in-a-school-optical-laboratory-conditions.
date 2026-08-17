@@ -35,5 +35,12 @@ Arrange the focused light source between legs and first Stage2 central with trip
 The experimental setup consists of a focused beam of linearly polarized light passing through the optical path of a solution of an optically active substance. After passing through the solution, the light passes through a second polarizer. The second polarizer rotates freely in a holding structure.
 When using the penumbral polarimetry method, the detector (eye) compares the areas of maximum light intensity coincidence between the two half-areas.
 
+## Practical measurements
+Dependence of observed rotation on solution concentration 
+<img width="1280" height="980" alt="image" src="https://github.com/user-attachments/assets/de50d19c-ac6f-4611-ac01-5f70caf9cd6a" />
+Dependence of observed rotation on trail length
+<img width="1280" height="979" alt="image" src="https://github.com/user-attachments/assets/35c0461b-53a8-481b-b535-8aa1a27ff34f" />
+
+
 # Contact information(for more precise instructions and help)
 Email: orovor9@gmail.com
